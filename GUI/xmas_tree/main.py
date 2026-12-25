@@ -206,7 +206,7 @@ def star(t: Turtle, y: float = 170, color: str = "yellow") -> None:
     _draw(t, 0, y, color, _star)
 
 
-def setup_screen(bg: str = "sky blue") -> TurtleScreen:
+def setup_screen(title: str = "Merry Christmas!", bg: str = "sky blue") -> TurtleScreen:
     s = Screen()
     s.setup(WIDTH, HEIGHT)
     s.screensize(WIDTH, HEIGHT)
@@ -215,6 +215,7 @@ def setup_screen(bg: str = "sky blue") -> TurtleScreen:
     c.vscroll.grid_remove()  # pyright: ignore
     s.bgcolor(bg)
     s.tracer(0)
+    s.title(title)
     return s
 
 
